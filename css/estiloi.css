@@ -1,0 +1,59 @@
+body {
+  background-color: rgb(183, 231, 247); /* Color de fondo */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del título */
+h1 {
+  color: rgb(248, 10, 10); /* Color del texto */
+  font-size: 20px;       /* Tamaño grande */
+  text-align: center;    /* Centrar texto */
+  margin-top: 150px;     /* Espacio desde arriba */
+  font-family: "Arial Black", sans-serif;
+}
+/* Estilo de la tabla */
+.tabla-datos {
+  margin: 50px auto;
+  border-collapse: separate;
+   border-spacing: 10px; /* Espacio entre celdas */
+  background-color: #598fdb;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+/* Estilo a las cajas de textos */
+input[type="text"],
+input[type="password"] {
+  width: 220px;
+  border: none;
+  border-bottom: 2px solid #63b3ed;
+  background: transparent;
+  color: white;
+  padding: 8px 5px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-bottom-color: #ca0b0b; /* cambia el color al enfocar */
+}
+/* Estilo al boton enviar de textos */
+input[type="submit"] {
+  background-color: #63b3ed;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #e8f0bd;
+  transform: scale(1.05);
+  color: rgb(245, 8, 8);
+}

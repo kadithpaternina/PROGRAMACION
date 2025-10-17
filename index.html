@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguridad</title>
+    <link rel="stylesheet" href="css/estiloi.css"><!--se llama el estiloi.css-->
+    <script src="js/seguridad.js"></script>
+</head>
+<body>
+       <!--El elemento <h1> en HTML se utiliza para definir el encabezado más importante en una página web. 
+        Aquí tienes un ejemplo sencillo que muestra cómo usarlo-->
+    <h1>¡PAGINA DE VERIFICACIÓN DE USUARIO!</h1>
+    <form>
+        <!--El elemento Form crea el formulario, el label define una etiqueta para ver el nombre el for debe coincidir con el id input-->
+        
+        
+        <!-- Se crea la Tabla para organizar las cajas de textos -->
+ <table class="tabla-datos">
+  <tr>
+    <!--input type="text" crea la caja de texto-->
+    <td><label for="Usuario">Usuario:</label></td>
+    <td><input type="text" id="usuario" name="usuario" placeholder=" "></td>
+  </tr>
+  <tr>
+    <td><label for="Clave">Clave:</label></td>
+    <td><input type="text" id="clave" name="clave" placeholder=" "></td>
+  </tr>
+  <tr>
+      <td colspan="2" style="text-align:center;">
+      <input type="submit" value="Enviar" onclick="verificar(); return false;">
+       <p id="resultado"></p>
+    </td>
+     
+  </tr>
+</table>                
+              
+</form>
+
+</body>
+</html>

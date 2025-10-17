@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e0f2fe; /* azul claro */
+}
+
+/* --- Barra del menú --- */
+.menu {
+  background-color: #1e3a8a; /* azul oscuro */
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* --- Lista del menú --- */
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+}
+
+/* --- Enlaces del menú --- */
+.menu a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* --- Efecto al pasar el mouse --- */
+.menu a:hover {
+  background-color: #60a5fa; /* azul más claro */
+  border-radius: 5px;
+  transform: scale(1.05);
+}
+
+/* --- Título principal --- */
+h1 {
+  text-align: center;
+  margin-top: 80px;
+  color: #1e3a8a;
+  font-size: 40px;
+}
